@@ -44,7 +44,7 @@ A responsive personal portfolio website showcasing my skills, projects, experien
 ## 📫 Contact
 
 - **Email:** music.rayhan88@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/rayhan-islam-bb6b62357
+- **LinkedIn:** https://www.linkedin.com/in/rayhan-islam-567591314
 - **GitHub:** https://github.com/rayhanislam09ri
 - **Website:** https://caztx.pages.dev/
 
