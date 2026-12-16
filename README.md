@@ -1,6 +1,6 @@
 # Hi, I'm Rayhan Islam 👋
 
-**Frontend Web Developer | HTML CSS Tailwind JavaScript | BSc CSE**
+**Full Stack Web Developer & AI Engineer | HTML CSS Tailwind JavaScript | BSc CSE**
 
 📍 Savar, Dhaka, Bangladesh
 
